@@ -1,5 +1,6 @@
 package com.traveler.servlet;
 import java.io.IOException;
+
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.*;
 import com.traveler.dao.UserDAO;
@@ -16,4 +17,4 @@ public class UpdateProfileServlet extends HttpServlet {
             res.sendRedirect("profile.jsp?msg=Profile Updated Successfully");
         } else res.sendRedirect("profile.jsp?msg=Update Failed");
     }
-}s
+}
