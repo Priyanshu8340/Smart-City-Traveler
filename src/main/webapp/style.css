@@ -1,0 +1,169 @@
+@charset "UTF-8";
+/* ===== 1. POORA PAGE ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f1f5ff; color: #333; min-height: 100vh; }
+a { text-decoration: none; }
+
+/* ===== 2. TOP NAVBAR - Jaise photo me upar hai ===== */
+.navbar {
+
+    background: #1a1a2e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+
+}
+.logo { font-size: 22px; font-weight: 800; letter-spacing: 0.5px; }
+.logo span { color: #ffb703; }
+.nav-links a { color: white; margin-left: 22px; font-size: 14px; font-weight: 600; }
+.nav-links a:hover { color: #ffb703; }
+
+/* ===== 3. HERO - India Gate wali photo - Home Page ke liye ===== */
+.hero {
+	
+    background-image: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=2000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    padding: 0 15px;
+    padding-top: 40px;
+
+   
+}
+.hero::before {
+    content: "";
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.45);
+}
+.hero h1, .hero p, .hero .search-box { position: relative; z-index: 2; }
+.hero h1 { font-size: 42px; font-weight: 800; text-shadow: 0 3px 12px rgba(0,0,0,0.6); }
+.hero p { font-size: 16px; margin-top: 8px; opacity: 0.95; }
+
+/* ===== 4. CHOTA HERO - Login, Register, Dashboard, Search, Booking, Payment ke liye ===== */
+.hero-small {
+    background-image: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=2000&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+    height: 280px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; color: white; position: relative;
+
+}
+.hero-small::before { content: ""; position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.5); }
+.hero-small h2 { position: relative; z-index: 2; font-size: 30px; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+.hero-small p { position: relative; z-index: 2; font-size: 14px; margin-top: 6px; }
+
+/* ===== 5. SEARCH BOX - Photo ke upar white box ===== */
+.search-box {
+    background: white;
+    width: 92%;
+    max-width: 900px;
+    margin: 25px auto 0 auto;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: end;
+    color: #333;
+    text-align: left;
+}
+.search-box label { font-size: 12px; font-weight: 700; color: #666; }
+
+/* ===== 6. CARD - Login, Register, Booking, Payment, Dashboard ===== */
+.card {
+    background: white;
+    width: 420px;
+    max-width: 92%;
+    margin: -40px auto 30px auto;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 5;
+}
+.card h3 { text-align: center; margin-bottom: 12px; color: #1e40af; }
+.card p { font-size: 14px; line-height: 1.6; }
+.card-big { width: 520px; text-align: center; }
+
+/* ===== 7. INPUT, SELECT ===== */
+input[type="text"], input[type="email"], input[type="password"], input[type="date"], input[type="number"], select {
+    width: 100%; padding: 12px; margin: 6px 0 14px 0;
+    border: 1.5px solid #ddd; border-radius: 10px; font-size: 14px; outline: none; background: #fafafa;
+}
+input:focus, select:focus { border-color: #2563eb; background: white; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
+.search-box input, .search-box select { flex: 1; min-width: 140px; margin: 0; }
+
+/* ===== 8. BUTTON ===== */
+.btn {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white; border: none; padding: 13px; width: 100%;
+    border-radius: 10px; cursor: pointer; font-size: 16px; font-weight: bold; margin-top: 5px;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 6px 15px rgba(37,99,235,0.4); }
+.btn-yellow { background: #f59e0b; color: #111; }
+.btn-yellow:hover { box-shadow: 0 6px 15px rgba(245,158,11,0.5); }
+.search-box .btn { flex: 1; min-width: 140px; margin: 0; background: #f59e0b; color: #111; }
+table .btn { width: auto; padding: 8px 18px; font-size: 14px; margin: 0; }
+.link { color: #2563eb; font-size: 14px; font-weight: 600; }
+.link:hover { text-decoration: underline; }
+
+/* ===== 9. MESSAGE ===== */
+.msg { color: #e11d48; background: #ffe4e6; padding: 10px; border-radius: 8px; text-align: center; font-size: 14px; margin-bottom: 12px; }
+.success { color: #15803d; background: #dcfce7; padding: 10px; border-radius: 8px; text-align: center; font-size: 14px; margin-bottom: 12px; }
+
+/* ===== 10. DESTINATION CARDS - Home Page neeche wale 4 photo wale card ===== */
+.section-title { text-align: center; font-size: 22px; font-weight: 800; margin: 35px 0 5px 0; }
+.section-sub { text-align: center; color: #666; font-size: 14px; margin-bottom: 20px; }
+.dest-grid {
+    display: flex; flex-wrap: wrap; gap: 16px;
+    justify-content: center; padding: 0 20px 30px 20px;
+}
+.dest-card {
+    width: 210px; background: white; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12); text-align: left;
+}
+.dest-card img { width: 100%; height: 130px; object-fit: cover; display: block; }
+.dest-card .dest-info { padding: 12px; }
+.dest-card h4 { font-size: 15px; }
+.dest-card p { font-size: 12px; color: #666; margin-top: 3px; }
+.dest-card .price { color: #1e40af; font-weight: 800; font-size: 14px; margin-top: 6px; }
+
+/* ===== 11. TABLE - Results ke liye ===== */
+table {
+    width: 92%; max-width: 950px; margin: 20px auto; background: white;
+    border-collapse: collapse; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+th { background: #1e40af; color: white; padding: 13px; font-size: 14px; }
+td { padding: 13px; border-bottom: 1px solid #eee; text-align: center; font-size: 14px; }
+tr:hover td { background: #eef2ff; }
+.center { text-align: center; margin: 15px 0; }
+.footer { text-align: center; color: #888; font-size: 13px; padding: 15px 0 25px 0; }
+
+/* ===== 12. MOBILE - Phone me bhi sahi dikhe ===== */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 30px; }
+    .search-box { flex-direction: column; }
+    .search-box input, .search-box select, .search-box .btn { width: 100%; }
+    .navbar { padding: 12px 15px; }
+    .nav-links a { margin-left: 12px; font-size: 13px; }
+    .dest-card { width: 100%; max-width: 320px; }
+}
+
+

@@ -1,0 +1,9 @@
+target/
+build/
+.settings/
+.metadata/
+.classpath
+.project
+*.class
+*.jar
+*.logsrc/main/webapp/WEB-INF/lib/mysql-connector-j-26.7.0/
